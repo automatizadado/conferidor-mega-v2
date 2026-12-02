@@ -12,9 +12,10 @@
     3089,
     3090,
     3091,
-    3092
+    3092,
+    3093
   ],
-  "restantes": 5,
+  "restantes": 4,
   "jogos": [
     {
       "dono": "Victor",
@@ -1561,6 +1562,206 @@
         }
       ],
       "processadoEm": "2026-12-01T04:06:59.699780+00:00"
+    },
+    {
+      "concurso": 3093,
+      "data": "01/12/2026",
+      "dezenas": [
+        9,
+        11,
+        20,
+        32,
+        40,
+        49
+      ],
+      "acumulou": true,
+      "premioSorteado": 0,
+      "proximoPremio": 96000000.0,
+      "resultados": [
+        {
+          "dono": "Victor",
+          "numeros": [
+            1,
+            13,
+            19,
+            24,
+            49,
+            57
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            49
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Marcelo",
+          "numeros": [
+            5,
+            10,
+            23,
+            37,
+            40,
+            53
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            40
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "William",
+          "numeros": [
+            10,
+            25,
+            33,
+            36,
+            47,
+            51
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Paulo",
+          "numeros": [
+            5,
+            10,
+            27,
+            33,
+            42,
+            53
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Carlos",
+          "numeros": [
+            11,
+            19,
+            25,
+            33,
+            45,
+            46
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            11
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Lau",
+          "numeros": [
+            5,
+            9,
+            15,
+            23,
+            45,
+            47
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            9
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Neto",
+          "numeros": [
+            4,
+            6,
+            16,
+            32,
+            38,
+            50
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            32
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Maycon",
+          "numeros": [
+            8,
+            19,
+            25,
+            28,
+            34,
+            39
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Ari",
+          "numeros": [
+            5,
+            11,
+            17,
+            24,
+            28,
+            29
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            11
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 10",
+          "numeros": [
+            6,
+            13,
+            17,
+            27,
+            33,
+            57
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 11",
+          "numeros": [
+            6,
+            10,
+            17,
+            27,
+            40,
+            42
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            40
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 12",
+          "numeros": [
+            5,
+            10,
+            24,
+            29,
+            37,
+            39
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        }
+      ],
+      "processadoEm": "2026-12-02T17:53:16.728295+00:00"
     }
   ]
 }
