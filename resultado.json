@@ -1,21 +1,21 @@
 {
-  "concurso": 3093,
-  "data": "01/12/2026",
+  "concurso": 3094,
+  "data": "03/12/2026",
   "dezenas": [
+    "01",
     "09",
-    "11",
-    "20",
-    "32",
-    "40",
-    "49"
+    "17",
+    "22",
+    "28",
+    "53"
   ],
   "acumulou": true,
   "premioSorteado": 0,
-  "premioConcurso": 88000000.0,
-  "premioAtual": 88000000.0,
-  "proximoPremio": 96000000.0,
-  "dataProximoConcurso": "03/12/2026",
+  "premioConcurso": 96000000.0,
+  "premioAtual": 96000000.0,
+  "proximoPremio": 130000000.0,
+  "dataProximoConcurso": "06/12/2026",
   "rateio": [],
-  "concursoAnterior": 3092,
-  "atualizadoEm": "2026-12-03T19:26:16.001298+00:00"
+  "concursoAnterior": 3093,
+  "atualizadoEm": "2026-12-04T09:58:31.553357+00:00"
 }
