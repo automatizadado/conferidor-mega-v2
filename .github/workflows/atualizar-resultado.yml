@@ -40,6 +40,7 @@ jobs:
           # ==================================================
 
           BASES = [
+              ("RESULTADOMEGA", "https://resultadomega.com.br/api/ultimo.json"),
               ("CAIXA", "https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena"),
               ("GUIDI", "https://api.guidi.dev.br/loteria/megasena"),
               ("HEROKU", "https://loteriascaixa-api.herokuapp.com/api/megasena"),
@@ -172,6 +173,7 @@ jobs:
 
           atual = None
           BASE_ATUAL = None
+          resultado_salvo = {}
           erros_api = []
           candidatos_validos = []
 
@@ -180,7 +182,9 @@ jobs:
           for nome_fonte, base_api in BASES:
               try:
                   print(f"Tentando fonte: {nome_fonte} - {base_api}")
-                  if nome_fonte == "CAIXA":
+                  if nome_fonte == "RESULTADOMEGA":
+                      url_ultimo = base_api
+                  elif nome_fonte == "CAIXA":
                       url_ultimo = base_api
                   elif nome_fonte == "GUIDI":
                       url_ultimo = base_api + "/ultimo"
@@ -188,6 +192,23 @@ jobs:
                       url_ultimo = base_api + "/latest"
 
                   candidato = buscar(url_ultimo)
+
+                  # Normaliza a API Resultado Mega para o formato interno.
+                  if nome_fonte == "RESULTADOMEGA":
+                      data_iso = str(candidato.get("data") or "").strip()
+                      if len(data_iso) == 10 and data_iso[4] == "-":
+                          candidato["data"] = datetime.strptime(data_iso, "%Y-%m-%d").strftime("%d/%m/%Y")
+                      candidato["valorEstimadoProximoConcurso"] = candidato.get("estimativaProximo")
+                      premios_api = candidato.get("premios") or {}
+                      candidato["listaRateioPremio"] = [
+                          {
+                              "faixa": int(faixa),
+                              "numeroDeGanhadores": int((dados or {}).get("ganhadores", 0) or 0),
+                              "valorPremio": float((dados or {}).get("rateio", 0) or 0)
+                          }
+                          for faixa, dados in premios_api.items()
+                      ]
+
                   numero_teste = candidato.get("concurso") or candidato.get("numero")
                   dezenas_teste = (
                       candidato.get("dezenas")
@@ -279,6 +300,13 @@ jobs:
 
               raise Exception(
                   "Numero do concurso invalido."
+              )
+
+          if concurso_salvo and concurso < concurso_salvo:
+              raise Exception(
+                  f"Fonte retornou concurso antigo ({concurso}); "
+                  f"o repositório já possui o concurso {concurso}. "
+                  "Atualização bloqueada para proteger os dados."
               )
 
 
@@ -374,6 +402,9 @@ jobs:
               or atual.get(
                   "proximoPremio"
               )
+              or atual.get(
+                  "estimativaProximo"
+              )
           )
 
 
@@ -401,7 +432,16 @@ jobs:
           )
 
           anterior = None
-          bases_historico = [BASE_ATUAL] + [b for b in BASES if b != BASE_ATUAL]
+          premio_concurso_salvo = None
+          if int(resultado_salvo.get("concurso") or 0) == concurso_anterior:
+              premio_concurso_salvo = resultado_salvo.get("proximoPremio")
+
+          # Resultado Mega não expõe endpoint individual para o concurso anterior.
+          # Usa a estimativa já salva quando o resultado anterior é sequencial.
+          bases_historico = [
+              (nome, base) for nome, base in BASES
+              if nome != "RESULTADOMEGA" and (nome, base) != BASE_ATUAL
+          ]
 
           for nome_fonte, base_api in bases_historico:
               try:
@@ -447,6 +487,7 @@ jobs:
               anterior.get("valorEstimadoProximoConcurso")
               or anterior.get("valorEstimadoProximo")
               or anterior.get("proximoPremio")
+              or premio_concurso_salvo
           )
 
           # A estimativa para o próximo sorteio vem do concurso atual.
@@ -521,10 +562,12 @@ jobs:
               "concursoAnterior":
                   concurso_anterior,
 
-              "atualizadoEm":
-                  datetime.now(
-                      timezone.utc
-                  ).isoformat()
+              "atualizadoEm": (
+                  resultado_salvo.get("atualizadoEm")
+                  if int(resultado_salvo.get("concurso") or 0) == concurso
+                  and resultado_salvo.get("dezenas") == [str(numero).zfill(2) for numero in dezenas]
+                  else datetime.now(timezone.utc).isoformat()
+              )
 
           }
 
