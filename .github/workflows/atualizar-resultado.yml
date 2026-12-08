@@ -207,7 +207,7 @@ jobs:
                       premios_api = candidato.get("premios") or {}
                       candidato["listaRateioPremio"] = [
                           {
-                              "faixa": int(faixa),
+                              "faixa": {6: 1, 5: 2, 4: 3}.get(int(faixa), int(faixa)),
                               "numeroDeGanhadores": int((dados or {}).get("ganhadores", 0) or 0),
                               "valorPremio": float((dados or {}).get("rateio", 0) or 0)
                           }
