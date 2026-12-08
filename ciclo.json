@@ -14,9 +14,10 @@
     3091,
     3092,
     3093,
-    3094
+    3094,
+    3095
   ],
-  "restantes": 3,
+  "restantes": 2,
   "jogos": [
     {
       "dono": "Victor",
@@ -354,8 +355,8 @@
         50
       ],
       "acumulou": true,
-      "premioSorteado": 0.0,
-      "proximoPremio": 40000000.0,
+      "premioSorteado": 0,
+      "proximoPremio": 40000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -565,7 +566,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 45000000.0,
+      "proximoPremio": 45000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -769,8 +770,8 @@
         59
       ],
       "acumulou": true,
-      "premioSorteado": 0.0,
-      "proximoPremio": 65000000.0,
+      "premioSorteado": 0,
+      "proximoPremio": 65000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -968,7 +969,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 75000000.0,
+      "proximoPremio": 75000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -1178,7 +1179,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 82000000.0,
+      "proximoPremio": 82000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -1382,7 +1383,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 88000000.0,
+      "proximoPremio": 88000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -1577,7 +1578,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 96000000.0,
+      "proximoPremio": 96000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -1777,7 +1778,7 @@
       ],
       "acumulou": true,
       "premioSorteado": 0,
-      "proximoPremio": 130000000.0,
+      "proximoPremio": 130000000,
       "resultados": [
         {
           "dono": "Victor",
@@ -1966,6 +1967,205 @@
         }
       ],
       "processadoEm": "2026-12-04T09:58:31.553913+00:00"
+    },
+    {
+      "concurso": 3095,
+      "data": "06/12/2026",
+      "dezenas": [
+        33,
+        36,
+        44,
+        46,
+        47,
+        60
+      ],
+      "acumulou": false,
+      "premioSorteado": 128180747.88,
+      "proximoPremio": 3500000,
+      "resultados": [
+        {
+          "dono": "Victor",
+          "numeros": [
+            1,
+            13,
+            19,
+            24,
+            49,
+            57
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Marcelo",
+          "numeros": [
+            5,
+            10,
+            23,
+            37,
+            40,
+            53
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "William",
+          "numeros": [
+            10,
+            25,
+            33,
+            36,
+            47,
+            51
+          ],
+          "acertos": 3,
+          "dezenasAcertadas": [
+            33,
+            36,
+            47
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Paulo",
+          "numeros": [
+            5,
+            10,
+            27,
+            33,
+            42,
+            53
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            33
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Carlos",
+          "numeros": [
+            11,
+            19,
+            25,
+            33,
+            45,
+            46
+          ],
+          "acertos": 2,
+          "dezenasAcertadas": [
+            33,
+            46
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Lau",
+          "numeros": [
+            5,
+            9,
+            15,
+            23,
+            45,
+            47
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            47
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Neto",
+          "numeros": [
+            4,
+            6,
+            16,
+            32,
+            38,
+            50
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Maycon",
+          "numeros": [
+            8,
+            19,
+            25,
+            28,
+            34,
+            39
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Ari",
+          "numeros": [
+            5,
+            11,
+            17,
+            24,
+            28,
+            29
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 10",
+          "numeros": [
+            6,
+            13,
+            17,
+            27,
+            33,
+            57
+          ],
+          "acertos": 1,
+          "dezenasAcertadas": [
+            33
+          ],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 11",
+          "numeros": [
+            6,
+            10,
+            17,
+            27,
+            40,
+            42
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        },
+        {
+          "dono": "Jogo 12",
+          "numeros": [
+            5,
+            10,
+            24,
+            29,
+            37,
+            39
+          ],
+          "acertos": 0,
+          "dezenasAcertadas": [],
+          "faixa": null
+        }
+      ],
+      "processadoEm": "2026-12-07T22:47:00-03:00"
     }
   ]
 }
