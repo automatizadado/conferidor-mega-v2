@@ -2,6 +2,11 @@ name: Atualizar Mega-Sena e Ciclo
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/atualizar-resultado.yml"
   schedule:
     - cron: "*/15 * * * *"
 
