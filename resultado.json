@@ -10,26 +10,26 @@
     "60"
   ],
   "acumulou": false,
-  "premioSorteado": 128180747.88,
-  "premioConcurso": 130000000,
-  "premioAtual": 130000000,
-  "proximoPremio": 3500000,
-  "dataProximoConcurso": "08/12/2026",
+  "premioSorteado": 0,
+  "premioConcurso": 130000000.0,
+  "premioAtual": 130000000.0,
+  "proximoPremio": 3500000.0,
+  "dataProximoConcurso": null,
   "rateio": [
     {
-      "faixa": 1,
-      "ganhadores": 1,
-      "valorPremio": 128180747.88
+      "faixa": 4,
+      "ganhadores": 4579,
+      "valorPremio": 816.75
     },
     {
-      "faixa": 2,
+      "faixa": 5,
       "ganhadores": 68,
       "valorPremio": 38499.07
     },
     {
-      "faixa": 3,
-      "ganhadores": 4579,
-      "valorPremio": 816.75
+      "faixa": 6,
+      "ganhadores": 1,
+      "valorPremio": 128180747.88
     }
   ],
   "concursoAnterior": 3094,
