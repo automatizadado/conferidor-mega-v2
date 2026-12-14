@@ -1,30 +1,30 @@
 {
-  "concurso": 3097,
-  "data": "10/12/2026",
+  "concurso": 3098,
+  "data": "13/12/2026",
   "dezenas": [
-    "08",
-    "12",
+    "14",
+    "16",
+    "25",
     "33",
-    "37",
-    "39",
-    "60"
+    "34",
+    "35"
   ],
   "acumulou": true,
   "premioSorteado": 0.0,
-  "premioConcurso": 7000000.0,
-  "premioAtual": 7000000.0,
-  "proximoPremio": 12000000.0,
+  "premioConcurso": 12000000.0,
+  "premioAtual": 12000000.0,
+  "proximoPremio": 16000000.0,
   "dataProximoConcurso": null,
   "rateio": [
     {
       "faixa": 3,
-      "ganhadores": 2382,
-      "valorPremio": 532.13
+      "ganhadores": 2504,
+      "valorPremio": 646.58
     },
     {
       "faixa": 2,
-      "ganhadores": 38,
-      "valorPremio": 23349.62
+      "ganhadores": 42,
+      "valorPremio": 26984.27
     },
     {
       "faixa": 1,
@@ -32,6 +32,6 @@
       "valorPremio": 0.0
     }
   ],
-  "concursoAnterior": 3096,
-  "atualizadoEm": "2026-12-11T11:44:32.990963+00:00"
+  "concursoAnterior": 3097,
+  "atualizadoEm": "2026-12-14T00:11:52.945584+00:00"
 }
